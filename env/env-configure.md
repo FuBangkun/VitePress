@@ -119,7 +119,7 @@ gcc --version
 
 ```powershell
 winget install --id astral-sh.uv -e
-uv python install
+uv python install --default --preview
 ```
 
 #### Arch Linux
